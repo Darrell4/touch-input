@@ -1,5 +1,8 @@
 # Mobile Input & Joystick System for Unity
 
+<img width="1950" height="1300" alt="8a2c2e90-2591-40dc-a657-8749e4d88cf6" src="https://github.com/user-attachments/assets/6ce7d530-f3ef-409d-b144-2df6bd5b1e3f" />
+
+
 A lightweight and flexible mobile control framework for Unity that provides reusable joystick systems, touch controls, customizable UI, and ready-to-use player controllers.
 
 Designed for mobile game development, this system allows developers to quickly implement responsive touchscreen controls without building an input system from scratch.
@@ -208,3 +211,11 @@ MobileInputSystem
 # Author
 
 Darrell Leitner
+
+# Screenshots
+
+<img width="2428" height="1352" alt="cf46052a-24ec-48a1-b75d-218b678136f5" src="https://github.com/user-attachments/assets/313a2ed2-7f5b-469e-9ecb-fe30a060fb54" />
+<img width="3464" height="1948" alt="e99854eb-6151-466f-96c7-42fd304cf7a4" src="https://github.com/user-attachments/assets/7ae245d5-e576-43c8-9084-8da91b6b7e89" />
+<img width="2388" height="1302" alt="7b8bbf83-f1d3-43bb-a989-2c812ee97cbf" src="https://github.com/user-attachments/assets/32755d5b-9bbc-4bda-9f5e-c975824f5dbc" />
+
+
